@@ -1,0 +1,5 @@
+build/
+tools/_test_upd/
+tools/_java_upd/
+tools/*.class
+.DS_Store
